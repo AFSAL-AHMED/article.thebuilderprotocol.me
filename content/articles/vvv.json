@@ -1,0 +1,27 @@
+{
+  "title": "vvv",
+  "deck": "Traditional container-based serverless functions introduce unacceptable latency penalties during traffic spikes. Here is how V8 isolates achieve sub-millisecond startup times without pre-warmed infrastructure.",
+  "channel": "Technology",
+  "format": "Technical Explainer",
+  "author": {
+    "name": "ggg",
+    "handle": "ghh",
+    "role": "ceo",
+    "bio": "bbbbbb",
+    "github": "",
+    "twitter": ""
+  },
+  "license": "CC BY-SA 4.0 — Author-Retained",
+  "aiDisclosure": "Human-authored. No AI-generated prose.",
+  "tags": [
+    "serverless",
+    "edge-computing",
+    "v8-isolates",
+    "performance",
+    "architecture"
+  ],
+  "body": "Eliminating Cold Starts: Building Zero-Latency Edge APIs with V8 Isolates",
+  "slug": "vvv",
+  "publishedAt": "2026-12-26T18:25:29.429Z",
+  "txHash": "TBP-2026-0xB19A1F79AD79"
+}
